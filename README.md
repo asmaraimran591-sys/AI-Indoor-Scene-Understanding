@@ -130,7 +130,9 @@ Do not interpret a high score on a small number of images as general model accur
 
 ## Author
 
-ASMARA IMRAN
-ISLAMIA UNIVERSITY BAHAWALPUR
-BACHELORS IN INFORMATION TECHNOLOGY
+**Asmara Imran**  
+BS Information Technology (BS IT)  
+The Islamia University of Bahawalpur, Pakistan
+
+**Project:** AI Indoor Scene Understanding & 2D Digital Twin Prototype
 
