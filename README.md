@@ -4,7 +4,7 @@ AI Indoor Scene Understanding & 2D Digital Twin Prototype is a Python-based appl
 
 The application provides an interactive platform for understanding indoor spaces through object detection, room type estimation, spatial relationship analysis, scene graph visualization, automated room descriptions, and 2D layout representation. It also includes room comparison, model evaluation, and an NLP-based voice assistant that allows users to ask questions about the analyzed scene.
 
-> **Project scope:**The project focuses on developing an intelligent indoor scene analysis system that combines computer vision, spatial analysis, and interactive visualization. Its scope includes:
+>Project scope:The project focuses on developing an intelligent indoor scene analysis system that combines computer vision, sp atial analysis, and interactive visualization. Its scope includes:
 
 - Detecting and identifying objects in indoor images.
 - Searching for specific detected objects.
